@@ -216,8 +216,6 @@ maraton = []
 total_maraton = 0
 
 for titulo, paginas in libros_ordenados:
-
-    # Comprobar si se puede añadir el libro
     if total_maraton + paginas <= objetivo:
         maraton.append(titulo)
         total_maraton += paginas
