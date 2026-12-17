@@ -23,15 +23,6 @@ class Mascota:
         else:
             print("Tu mascota está muy cansada para jugar")
 
-    def ladrar(self):
-        print(self.nombre, "está ladrando: ¡Guau!")
-
-    def maullar(self):
-        print(self.nombre, "está maullando: ¡Miau!")
-
-    def dormir(self):
-        print(self.nombre, "está durmiendo: Zzz")
-
     def estado(self):
         print("Nombre:", self.nombre)
         print("Energía:", self.energia)
@@ -51,10 +42,8 @@ while True:
     opcion = input("Elige una opción: ")
     if opcion == "1":
         mi_mascota.comer()
-        mi_mascota.ladrar()
     elif opcion == "2":
         mi_mascota.jugar()
-        mi_mascota.maullar()
     elif opcion == "3":
         mi_mascota.estado()
     elif opcion == "4":
